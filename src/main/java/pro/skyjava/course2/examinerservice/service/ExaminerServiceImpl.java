@@ -7,6 +7,7 @@ import pro.skyjava.course2.examinerservice.exception.BadRequestException;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
+import java.util.Collection;
 
 @Service
 public class ExaminerServiceImpl implements ExaminerService {
